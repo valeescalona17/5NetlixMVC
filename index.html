@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peaje Cardenal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section id="suscriptorForm">
+    <h3>Datos del suscriptor</h3>
+    <input type="text" id="suscriptorForm_inCedula" placeholder="Cedula"></input><br>
+    <input type="text" style="width: 350px;" id="suscriptorForm_inPlan" placeholder="Tipo de plan( A: para 1 TV, B: para 2 TVs, C: para 5 TVs)"></input><br>
+    <button id="suscriptorForm_btProcesar">Procesar</button>
+  </section>
+  <section id="mainForm">
+    <h3>Info de la agencia</h3>
+    <div id="mainForm_salida"></div>
+  </section>
+
+  <script type="module">
+    import Cl_principal from "./dist/principal.js";
+    new Cl_principal()
+  </script>
+</body>
+</html>
